@@ -1,0 +1,9 @@
+{
+  "total": 4,
+  "available": 2,
+  "occupied": 2,
+  "slot1": "Occupied",
+  "slot2": "Available",
+  "slot3": "Occupied",
+  "slot4": "Available"
+}
